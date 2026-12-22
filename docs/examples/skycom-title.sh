@@ -21,6 +21,9 @@ cline(){ local txt="$1" fg="$2" bg="$3" pad; pad=$(( (W-${#txt})/2 )); [ "$pad" 
   printf '\033[48;2;%sm\033[38;2;%sm%*s%s%*s\033[0m\n' "$(rgb "$bg")" "$(rgb "$fg")" "$pad" '' "$txt" "$((W-pad-${#txt}))" ''; }
 
 glyph(){ case "$1$2" in
+    S0) echo "#####";; S1) echo "#    ";; S2) echo "#    ";; S3) echo " ### ";; S4) echo "    #";; S5) echo "    #";; S6) echo "#####";;
+    K0) echo "#   #";; K1) echo "#  # ";; K2) echo "# #  ";; K3) echo "##   ";; K4) echo "# #  ";; K5) echo "#  # ";; K6) echo "#   #";;
+    Y0) echo "#   #";; Y1) echo "#   #";; Y2) echo " # # ";; Y3) echo "  #  ";; Y4) echo "  #  ";; Y5) echo "  #  ";; Y6) echo "  #  ";;
     C0) echo "#####";; C1) echo "#    ";; C2) echo "#    ";; C3) echo "#    ";; C4) echo "#    ";; C5) echo "#    ";; C6) echo "#####";;
     A0) echo " ### ";; A1) echo "#   #";; A2) echo "#   #";; A3) echo "#####";; A4) echo "#   #";; A5) echo "#   #";; A6) echo "#   #";;
     P0) echo "#### ";; P1) echo "#   #";; P2) echo "#   #";; P3) echo "#### ";; P4) echo "#    ";; P5) echo "#    ";; P6) echo "#    ";;
@@ -31,7 +34,7 @@ ON="▀▀"; OFF="  "; GAP="  "
 lineword(){ local topc=$1 botc=$2 r line seg ch c pad vis
   for r in 0 1 2 3 4 5 6; do
     line=""
-    for L in C A P C O M; do seg="$(glyph "$L" "$r")"
+    for L in S K Y C O M; do seg="$(glyph "$L" "$r")"
       for ((i=0;i<${#seg};i++)); do ch="${seg:$i:1}"; [ "$ch" = "#" ] && line+="$ON" || line+="$OFF"; done
       line+="$GAP"; done
     c=$(interp "$topc" "$botc" "$r" 6); vis=$(( 6*10 + 6*2 )); pad=$(( (W-vis)/2 )); [ "$pad" -lt 0 ] && pad=0
