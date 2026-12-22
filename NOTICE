@@ -1,0 +1,6 @@
+note: the Atari Classic font in src/skycom/fonts/ is Mark Simonson's freeware, under its own
+Read Me / license, which ships beside it and is installed by 'skycom install-font'.
+
+The bundled src/skycom/_vendor/laya_page.py is from Chenney Zhuang's laya-browser-agent
+(Apache-2.0). Its license, provenance, and retained upstream attributions are adjacent
+in LAYA_LICENSE.txt and LAYA_NOTICE.txt.

@@ -1,0 +1,30 @@
+{
+  "recipes": {
+    "draft-editor": {
+      "description": "Replace text in a single-field draft editor whose initial page has a Draft field and Save draft action, then reopen the saved draft and verify its text. Not email inboxes, recipients, attachments, sending, cancelling edits, record search, or wizard creation.",
+      "strategy": {
+        "instruction": "Execute the task using only the listed real tools. Return JSON action and value. Do not invent tools. No command is run merely by describing it.\n\n1. Observe the current state provided in the observation. If the requested outcome is visibly verified (e.g., text is saved, page confirms success, target data is displayed), immediately call 'finish'.\n2. Perform actions sequentially. After each action, the next observation will be supplied automatically. If the state matches the goal, finish. If not, proceed to the next logical step.\n3. Finish only after observing the requested outcome in the supplied observation.",
+        "runtime": {
+          "enable_thinking": "off",
+          "response_tokens": 1024,
+          "actor": "qwen36",
+          "read_action": "omit"
+        }
+      },
+      "enabled": false,
+      "models": [
+        "qwen3.6:27b"
+      ],
+      "strategy_hash": "4e2f2f789e8a0472269d7128246ac24649f738008ef2ed54dfd13f442ca29331",
+      "evidence": "/Users/t/dev/skycom-labs/lab4-runs/20261016T054600Z-production-acceptance/report.json",
+      "status": "preserved_pending_selector_and_completion_repair",
+      "lab_evidence": "/Users/t/dev/skycom-labs/lab4-runs/20261016T055534Z-mixed/recipe-ledger.json",
+      "lab_status": "qualified_scoped_candidate"
+    }
+  },
+  "qualification": {
+    "production_attempts": 18,
+    "qualified": false,
+    "reason": "Cancel misrouting and completion-assessor failures; preserve draft wins without default activation."
+  }
+}

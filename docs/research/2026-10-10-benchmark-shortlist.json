@@ -1,0 +1,141 @@
+{
+  "retrieved_utc": "2026-10-11T02:31:43.223559+00:00",
+  "status": "External benchmark research, not Skycom performance; no models downloaded or installed.",
+  "decision_index": {
+    "source": "https://huggingface.co/spaces/multimodalart/jev-decision-index",
+    "data": "https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/index.json",
+    "sha256": "e36e31af5a0dc246b259705107f430b9a2b48af625b6b85ecffba9bca980ee48",
+    "edition": "Decision Index 0.3.1",
+    "generated_utc": "2026-10-10T07:54:16Z",
+    "metric": "balanced_skill: Full score, 20% public + 50% private same skills + 30% private new domains",
+    "jev_reference": 60.11,
+    "top_models": [
+      {
+        "name": "Perplexity Decider v1.1 (27B)",
+        "score": 62.75,
+        "model_url": "https://huggingface.co/perplexity-ai/pplx-decider-v1.1-27b",
+        "weights_note": null
+      },
+      {
+        "name": "Fastino GLiDE no-thinking (28B)",
+        "score": 60.21,
+        "model_url": null,
+        "weights_note": "Open weights coming soon"
+      },
+      {
+        "name": "Torchcast Decision 27B",
+        "score": 59.91,
+        "model_url": "https://huggingface.co/torchcast-ai/torchcast-decision-27b",
+        "weights_note": null
+      },
+      {
+        "name": "deck31b (Gemma 4 31B)",
+        "score": 59.03,
+        "model_url": null,
+        "weights_note": null
+      },
+      {
+        "name": "Kev 27B",
+        "score": 58.78,
+        "model_url": "https://huggingface.co/jaredpalmer/kev-27b",
+        "weights_note": null
+      },
+      {
+        "name": "Quyet-1.0-Large",
+        "score": 58.71,
+        "model_url": "https://huggingface.co/chinhnc/Quyet-1.0-Large",
+        "weights_note": null
+      },
+      {
+        "name": "Blink v0.3 26B-A4B (NVFP4)",
+        "score": 57.76,
+        "model_url": "https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-NVFP4",
+        "weights_note": null
+      },
+      {
+        "name": "Decider chat \u00b7 Gemma-4-31B",
+        "score": 57.62,
+        "model_url": null,
+        "weights_note": null
+      }
+    ]
+  },
+  "screenspot_pro": {
+    "source": "https://gui-agent.github.io/grounding-leaderboard/",
+    "data": "https://gui-agent.github.io/grounding-leaderboard/results/screenspot_pro.json",
+    "sha256": "78bdb52432e27d4814ad944e5c11d7322b06b0d26729c446ef7c841460cf2788",
+    "metric": "overall grounding accuracy; systems may use multiple models/crops; not workflow completion",
+    "top_entries": [
+      {
+        "name": "GroundCascade (Indeed-UI-32B + KV-Ground-8B)",
+        "accuracy_percent": 85.14,
+        "source": ""
+      },
+      {
+        "name": "GroundCascade (Indeed-UI-32B + Indeed-UI-8B)",
+        "accuracy_percent": 85.01,
+        "source": ""
+      },
+      {
+        "name": "Indeed-UI-32B-zoomin",
+        "accuracy_percent": 82.73,
+        "source": "https://github.com/intelligence-indeed/Indeed-UI"
+      },
+      {
+        "name": "Indeed-UI-8B-zoom-in",
+        "accuracy_percent": 80.96,
+        "source": "https://www.modelscope.cn/models/IntellgenceIndeed/Indeed-UI-8B"
+      },
+      {
+        "name": "KV-Ground-8B + Qwen3.5-27B Consistency Router",
+        "accuracy_percent": 80.9,
+        "source": "https://github.com/omxyz/zoom-consistency-routing"
+      },
+      {
+        "name": "KV-Ground-GuiOwl1.5-0315-8B-ZoomIn",
+        "accuracy_percent": 80.52,
+        "source": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315"
+      },
+      {
+        "name": "Holo2-235B-A22B (Agentic)",
+        "accuracy_percent": 78.49,
+        "source": "https://huggingface.co/Hcompany/Holo2-235B-A22B"
+      },
+      {
+        "name": "MAI-UI-32B (MVP)",
+        "accuracy_percent": 77.46,
+        "source": ""
+      },
+      {
+        "name": "AdaZoom-GUI-4B (cond. zoom-in, refine w/ Qwen3.5-397B)",
+        "accuracy_percent": 76.79,
+        "source": ""
+      },
+      {
+        "name": "KV-Ground-GuiOwl1.5-4B-0228-ZoomIn",
+        "accuracy_percent": 76.41,
+        "source": "https://huggingface.co/vocaela/KV-Ground-4B-BaseGuiOwl1.5-0228"
+      },
+      {
+        "name": "Holo2-30B-A3B (Agentic)",
+        "accuracy_percent": 75.21,
+        "source": "https://huggingface.co/Hcompany/Holo2-30B-A3B"
+      },
+      {
+        "name": "MVP_Qwen3VL-32B",
+        "accuracy_percent": 74.15,
+        "source": ""
+      }
+    ]
+  },
+  "other_sources": [
+    "https://benchmarkheaven.com/jev-models",
+    "https://benchmarkheaven.com/jev-models/api",
+    "https://hannolabs.ai/field-notes/decisionbench",
+    "https://jevbench.github.io/",
+    "https://jevbench.dev/",
+    "https://osworld-v2.xlang.ai/",
+    "https://github.com/meituan/EvoCUA",
+    "https://arxiv.org/abs/2602.16855"
+  ]
+}

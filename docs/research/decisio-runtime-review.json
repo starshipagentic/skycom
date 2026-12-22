@@ -1,0 +1,34 @@
+{
+  "repo": "https://github.com/aminry/decisio",
+  "revision": "eb2b3de85bf11ebd2476eca273263c78e1c88fd2",
+  "paths": [
+    "docs/design/mlx-backend.md",
+    "examples/demos/fsd/pyproject.toml",
+    "examples/demos/ultrafast/pyproject.toml",
+    "pyproject.toml",
+    "src/decisio/serve/mlx_engine.py",
+    "tests/mlx",
+    "tests/mlx/serving_gates.py",
+    "tests/mlx/test_gemma_conversions.py",
+    "tests/unit/test_mlx_engine.py"
+  ],
+  "weights_manifest": "docs/research/manifests/decisio-gemma4-31b-mlx6.json",
+  "status": "metadata only; not installed or qualified",
+  "inspected_files": [
+    {
+      "path": "src/decisio/serve/mlx_engine.py",
+      "sha256": "335e1f19e1f654817fdc1fede13e106a202348b34c87aedbeadbb66820f81955",
+      "url": "https://raw.githubusercontent.com/aminry/decisio/eb2b3de85bf11ebd2476eca273263c78e1c88fd2/src/decisio/serve/mlx_engine.py"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "1f6a87535bf23cb6e0db2fbb454ee42dfe9240100c72fb4b42354b9720a5300a",
+      "url": "https://raw.githubusercontent.com/aminry/decisio/eb2b3de85bf11ebd2476eca273263c78e1c88fd2/pyproject.toml"
+    },
+    {
+      "path": "docs/design/mlx-backend.md",
+      "sha256": "812b9b487c46c1d537c3db316caa47041ca1063ce84e7e01a5cb7861b9e5f198",
+      "url": "https://raw.githubusercontent.com/aminry/decisio/eb2b3de85bf11ebd2476eca273263c78e1c88fd2/docs/design/mlx-backend.md"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "repo": "chinhnc/Quyet-1.0-Large",
+  "revision": "9a0f051112ba4301f6e4c8b87fc088ce00b11aae",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1570,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/.gitattributes",
+      "algorithm": "git-blob-sha1",
+      "digest": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11343,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/LICENSE",
+      "algorithm": "git-blob-sha1",
+      "digest": "7ece8719d2e4b9ef8ad7904cd935f9003d043d7b"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 1110,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/MANIFEST.sha256",
+      "algorithm": "git-blob-sha1",
+      "digest": "4eff829479f2a919d417722dcbdc4358ce273a5e"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 361,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/NOTICE",
+      "algorithm": "git-blob-sha1",
+      "digest": "dbc12569e418e0825e85fef1aa10c86d6366430d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3445,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/README.md",
+      "algorithm": "git-blob-sha1",
+      "digest": "beae2a479d94ac279ab0040ef1b9a0a9d27dbae9"
+    },
+    {
+      "path": "chat_template.jinja",
+      "bytes": 18683,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/chat_template.jinja",
+      "algorithm": "git-blob-sha1",
+      "digest": "4741bf6e4132ba23a5537f9d6e74e9a6d613d7cd"
+    },
+    {
+      "path": "config.json",
+      "bytes": 4621,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "5f291aa9973fbb38982f9bade924989edc7b895d"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 208,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/generation_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6"
+    },
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "bytes": 49784788364,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/model-00001-of-00002.safetensors",
+      "algorithm": "sha256",
+      "digest": "7e06d4a9d5f4730825c5135fda7ccac487b03c2ccd6874dba23c2698fdd999cd"
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "bytes": 12761549884,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/model-00002-of-00002.safetensors",
+      "algorithm": "sha256",
+      "digest": "f06a5e116f67cf3f5380d00aaa7c2f864f107065e96c0930f566ff3af44c83a7"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 120246,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/model.safetensors.index.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "17fcef4a0ceb639c8ad4e2f7719f70aaff7de63b"
+    },
+    {
+      "path": "processor_config.json",
+      "bytes": 1689,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/processor_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "5465974d23e1eca2c46c2809b26c997946ce0d90"
+    },
+    {
+      "path": "quyet_config.json",
+      "bytes": 546,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/quyet_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "152f838b213a62bd6e707c7f8938175576190815"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 32169626,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/tokenizer.json",
+      "algorithm": "sha256",
+      "digest": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 3082,
+      "url": "https://huggingface.co/chinhnc/Quyet-1.0-Large/resolve/9a0f051112ba4301f6e4c8b87fc088ce00b11aae/tokenizer_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "6068e357379d36f823c377e30efb101fa2c67fe4"
+    }
+  ]
+}

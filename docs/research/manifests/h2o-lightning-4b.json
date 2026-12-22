@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "repo": "h2oai/h2o-lightning-4b",
+  "revision": "0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de",
+  "selection": "Root runtime files and merged weights; excludes demonstration media and redundant adapter.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/.gitattributes",
+      "bytes": 2821,
+      "algorithm": "git-blob-sha1",
+      "digest": "d30bdf78548e0095c1dbcf03f44185f1fb8efc8c"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/LICENSE",
+      "bytes": 11544,
+      "algorithm": "git-blob-sha1",
+      "digest": "f938136e3adacfd92be087f6e113b5d6d97f678f"
+    },
+    {
+      "path": "README.md",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/README.md",
+      "bytes": 32294,
+      "algorithm": "git-blob-sha1",
+      "digest": "fdd1e83d62767b46f53fbb27fe4feadbf6df1aee"
+    },
+    {
+      "path": "chat_template.jinja",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/chat_template.jinja",
+      "bytes": 7756,
+      "algorithm": "git-blob-sha1",
+      "digest": "a585dec894e63da457d9440ec6aa7caa16d20860"
+    },
+    {
+      "path": "config.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/config.json",
+      "bytes": 2872,
+      "algorithm": "git-blob-sha1",
+      "digest": "8b131a91b46d11f5e04a22e66f9d341ed30ab1bf"
+    },
+    {
+      "path": "example_receipt.png",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/example_receipt.png",
+      "bytes": 31051,
+      "algorithm": "git-blob-sha1",
+      "digest": "8b74d218ccb6c3388bd6be2b56a4d372575c3028"
+    },
+    {
+      "path": "generation_config.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/generation_config.json",
+      "bytes": 116,
+      "algorithm": "git-blob-sha1",
+      "digest": "5c82823157c9f9990e90eac595799b69ce524ac8"
+    },
+    {
+      "path": "h2o_lightning_shim.py",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/h2o_lightning_shim.py",
+      "bytes": 48306,
+      "algorithm": "git-blob-sha1",
+      "digest": "935ab695a7f96c4a2ab504a08208601f1757fbe6"
+    },
+    {
+      "path": "merges.txt",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/merges.txt",
+      "bytes": 3353259,
+      "algorithm": "git-blob-sha1",
+      "digest": "a494e019ca1502219fd0128658b979e5f05ae8e8"
+    },
+    {
+      "path": "model.safetensors",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/model.safetensors",
+      "bytes": 9078620536,
+      "algorithm": "sha256",
+      "digest": "2d51561f221e1549d91bd1c38b3512a1435dd32950d454a9f040f1d4d11497b6"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/preprocessor_config.json",
+      "bytes": 390,
+      "algorithm": "git-blob-sha1",
+      "digest": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+    },
+    {
+      "path": "serve.sh",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/serve.sh",
+      "bytes": 2023,
+      "algorithm": "git-blob-sha1",
+      "digest": "435ce894cb0da3ea8b8bbbb279447691d7cc1116"
+    },
+    {
+      "path": "serve_config.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/serve_config.json",
+      "bytes": 2224,
+      "algorithm": "git-blob-sha1",
+      "digest": "5e6fef1c73eb8ad386cbf80fb295e26938f03d35"
+    },
+    {
+      "path": "test_shim.py",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/test_shim.py",
+      "bytes": 28547,
+      "algorithm": "git-blob-sha1",
+      "digest": "684e8d456a8c8cee95481c172ea217be28dcf113"
+    },
+    {
+      "path": "tokenizer.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/tokenizer.json",
+      "bytes": 12807982,
+      "algorithm": "sha256",
+      "digest": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/tokenizer_config.json",
+      "bytes": 16710,
+      "algorithm": "git-blob-sha1",
+      "digest": "eda48d3e75a8e59a8479ee4ec8b37f76e711d9c1"
+    },
+    {
+      "path": "video_preprocessor_config.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/video_preprocessor_config.json",
+      "bytes": 385,
+      "algorithm": "git-blob-sha1",
+      "digest": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+    },
+    {
+      "path": "vocab.json",
+      "url": "https://huggingface.co/h2oai/h2o-lightning-4b/resolve/0940cbd7f3d2c9ee618e5dfaa3c74bfb765b12de/vocab.json",
+      "bytes": 6722759,
+      "algorithm": "git-blob-sha1",
+      "digest": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+    }
+  ]
+}

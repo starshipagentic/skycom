@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "repo": "vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315",
+  "revision": "a3c224bdd97ed6de15baef3524eb590c480e0d78",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1519,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/.gitattributes",
+      "algorithm": "git-blob-sha1",
+      "digest": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8233,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/README.md",
+      "algorithm": "git-blob-sha1",
+      "digest": "072e6a057699cb43cdcb29c00b5f0e3a8c1072e5"
+    },
+    {
+      "path": "chat_template.json",
+      "bytes": 5499,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/chat_template.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "1081bacf1af7c7c6de4a585ce02cd0fd34e382da"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1468,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "35b3594fcf10f762df175a332d84f8cbd57de055"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 214,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/generation_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "3c8523257004002e8fbab1f5fb822802ba1bf46e"
+    },
+    {
+      "path": "merges.txt",
+      "bytes": 1671839,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/merges.txt",
+      "algorithm": "git-blob-sha1",
+      "digest": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    {
+      "path": "model-00001-of-00004.safetensors",
+      "bytes": 4998056552,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/model-00001-of-00004.safetensors",
+      "algorithm": "sha256",
+      "digest": "f164eb94dc6450a8159138c2397e46048da8b44f470783c892dfe2575980f3a6"
+    },
+    {
+      "path": "model-00002-of-00004.safetensors",
+      "bytes": 4915962464,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/model-00002-of-00004.safetensors",
+      "algorithm": "sha256",
+      "digest": "f9f313c965fb5ef82ddc511c3e94b9ff3d12cb611a3a0e63b7fa88c413cf16b4"
+    },
+    {
+      "path": "model-00003-of-00004.safetensors",
+      "bytes": 4915962496,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/model-00003-of-00004.safetensors",
+      "algorithm": "sha256",
+      "digest": "c312efb2b5b0102241993b3cbdba194f73aac57e9932c8438760190721709fc9"
+    },
+    {
+      "path": "model-00004-of-00004.safetensors",
+      "bytes": 2704357976,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/model-00004-of-00004.safetensors",
+      "algorithm": "sha256",
+      "digest": "cf80b49638fabf9e58cea8d9f523cbdfd7696260b87bcfcc4b6f820ee62f8cfc"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 67759,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/model.safetensors.index.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "5857ec62530eb589b1876034dd5386f1d98131a6"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 390,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/preprocessor_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 7032403,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/tokenizer.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 10868,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/tokenizer_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "d3d3763207692c78780f4bf42d4dadf49a5c8012"
+    },
+    {
+      "path": "video_preprocessor_config.json",
+      "bytes": 386,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/video_preprocessor_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "d8dc2a4c15c7a2c9d00d411d0dfe46557b74fead"
+    },
+    {
+      "path": "vocab.json",
+      "bytes": 2776833,
+      "url": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315/resolve/a3c224bdd97ed6de15baef3524eb590c480e0d78/vocab.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "repo": "mlx-community/gemma-4-31b-it-6bit",
+  "revision": "7d13b589b7260ba361377b41693a6fdb82b1e06f",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1570,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/.gitattributes",
+      "algorithm": "git-blob-sha1",
+      "digest": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 733,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/README.md",
+      "algorithm": "git-blob-sha1",
+      "digest": "2e13c4a9cfdf3a5bab69bd31262c20926251907f"
+    },
+    {
+      "path": "chat_template.jinja",
+      "bytes": 17466,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/chat_template.jinja",
+      "algorithm": "git-blob-sha1",
+      "digest": "e61bbfe9a31db79ea1e4e557b046f895ad7899d0"
+    },
+    {
+      "path": "config.json",
+      "bytes": 6046,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "3b6ac11a0e3890b770ca13b64759031e13357d8d"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 208,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/generation_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6"
+    },
+    {
+      "path": "model-00001-of-00005.safetensors",
+      "bytes": 5282895166,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/model-00001-of-00005.safetensors",
+      "algorithm": "sha256",
+      "digest": "4080dfeb5feff99e8dddb3141a63a6c43f379bc0d0b9356f7fea6e9a7501601b"
+    },
+    {
+      "path": "model-00002-of-00005.safetensors",
+      "bytes": 5287509325,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/model-00002-of-00005.safetensors",
+      "algorithm": "sha256",
+      "digest": "480429a84179090cb54dd3a3d340c52abf96659f77d0e909bfa200b6a74e6ce6"
+    },
+    {
+      "path": "model-00003-of-00005.safetensors",
+      "bytes": 5350174911,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/model-00003-of-00005.safetensors",
+      "algorithm": "sha256",
+      "digest": "4d49f48f0398685dbfea5d4a8c53ffad8d5497af615d5e40d4a1630b9a528985"
+    },
+    {
+      "path": "model-00004-of-00005.safetensors",
+      "bytes": 5336710270,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/model-00004-of-00005.safetensors",
+      "algorithm": "sha256",
+      "digest": "a25551dc05ab7c4e0b5480c79108bf74629bff15bd1dd8cb1e99bd0d5bbd1e8e"
+    },
+    {
+      "path": "model-00005-of-00005.safetensors",
+      "bytes": 4830279113,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/model-00005-of-00005.safetensors",
+      "algorithm": "sha256",
+      "digest": "c422dcef1fc432934d929ce1450f63241dc9602a4c9a2038f7cc893e9d684600"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 205370,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/model.safetensors.index.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "ba60778d6af4867b3dd0b8f89c77f89953125031"
+    },
+    {
+      "path": "processor_config.json",
+      "bytes": 1316,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/processor_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "a086fb7e04b477c291a120b0a004abb78b11c6d2"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 32169626,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/tokenizer.json",
+      "algorithm": "sha256",
+      "digest": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 2740,
+      "url": "https://huggingface.co/mlx-community/gemma-4-31b-it-6bit/resolve/7d13b589b7260ba361377b41693a6fdb82b1e06f/tokenizer_config.json",
+      "algorithm": "git-blob-sha1",
+      "digest": "cf6235aee46a24bf71f251c0a4e7a0379948f7d2"
+    }
+  ]
+}

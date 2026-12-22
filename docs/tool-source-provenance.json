@@ -1,0 +1,63 @@
+[
+  {
+    "name": "pdffill",
+    "source": "/Users/t/dev/EXP31-pi-dev-tools/tools/pdftools/pdffill",
+    "sha256": "3b4ca9f9f40317043ffbe2a6b15883bdc19dedac599af57d1e9c05916cdb1268",
+    "changes": "Removed machine-specific venv re-exec; packaged under skycom.lanes. Subsequent correctness fixes are in Git history."
+  },
+  {
+    "name": "pdfstamp",
+    "source": "/Users/t/dev/EXP31-pi-dev-tools/tools/pdftools/pdfstamp",
+    "sha256": "d9a9fcae62d9cf5a256e76d814a2dbb56371d18708ef72bd7ca2e1fb5380a949",
+    "changes": "Removed machine-specific venv re-exec; packaged under skycom.lanes. Subsequent correctness fixes are in Git history."
+  },
+  {
+    "name": "pdfclean",
+    "source": "/Users/t/dev/EXP31-pi-dev-tools/tools/pdftools/pdfclean",
+    "sha256": "d30abef3cc33022ba9620204bc3e7f694f7fc76663883da731729b098177d7d2",
+    "changes": "Removed machine-specific venv re-exec; packaged under skycom.lanes. Subsequent correctness fixes are in Git history."
+  },
+  {
+    "name": "realbrowse",
+    "source": "/Users/t/bin/realbrowse",
+    "sha256": "c8bf6dbfdc038b00c2af4c58b0cb16a1eb6d51ba779e0a8d0f20d245a0259115",
+    "changes": "Removed venv re-exec and unconditional registry read; judge follows explicit Skycom config; freeform imports are lazy; guards enabled by default; unfinished goals fail."
+  },
+  {
+    "name": "ax",
+    "source": "/Users/t/bin/ax",
+    "sha256": "64e29bc547b16840e735a8150b1420f98b61027de74ac2d0f470451748f94ba3",
+    "changes": "Original shell script unmodified; packaged Python wrapper invokes /bin/bash, validates argument counts, explains checkmark selection, and retries only read-only invalid-index errors up to four attempts."
+  },
+  {
+    "name": "websecret",
+    "source": "/Users/t/bin/websecret",
+    "sha256": "8c8714ca02eed9b93a5ac8d6b844cd69087cb67afb26779aa53ff45414786014",
+    "changes": "Packaged original stdlib helper; corrected username/comment and per-record listing, decoded marked hex passwords without whitespace loss, made has metadata-only, and added explicit isolated Keychain selection with bounded requests."
+  },
+  {
+    "name": "axmouse",
+    "source": "/Users/t/bin/axmouse",
+    "sha256": "7ed8b5219481b6f4810a16603712f9fe3415d92e219b49eb5f9488965bc5dd3d",
+    "changes": "Removed machine-specific interpreter re-exec; explicit optional dependency, validated CLI arguments, permission preflight, and mouse-up cleanup on Python failures."
+  },
+  {
+    "name": "axlocate",
+    "source": "/Users/t/bin/axlocate",
+    "sha256": "71968b6f04eb49d1c0b3ff87979ffdf18d6d087702db24544c8b3877df9b5e20",
+    "changes": "Removed interpreter re-exec; packaged Vision dependency; private bounded capture with guaranteed temporary cleanup; explicit logical-coordinate mapping; ambiguous matches fail rather than choose first."
+  },
+  {
+    "name": "dlaya",
+    "source": "/Users/t/bin/dlaya",
+    "sha256": "4bcc1086a7ff49073cf68befc81c35524eb48904b987794c6242aff7a72d4e0e",
+    "changes": "Removed private interpreter/import paths; packaged backend, explicit target/operation validation and default guards."
+  },
+  {
+    "name": "laya_page",
+    "source": "/Users/t/dev/laya/laya-browser-agent/localdecide/page.py",
+    "revision": "c71b7c7b3319d0b8e5a93eec150af2e6ba5cfc35",
+    "sha256": "fe742d1768c1868bc4683d50a3991020d68e2ba620aea1d5022c1011ea5b1213",
+    "changes": "Unmodified third-party module; Apache-2.0 license and notice alongside source."
+  }
+]

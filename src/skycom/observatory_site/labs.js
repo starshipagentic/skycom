@@ -1,0 +1,26 @@
+const armName=(c,s)=>s.replace('lab1-fixed','original').replace('lab1-learning',c.learning_rounds?.length||c.approach?.startsWith('LABS/3')?'learned strategy':'instruction learner').replace('lab2-harness2','Harness²');
+const el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
+async function render(){
+ const data=await (await fetch('/api/labs')).json(),root=document.getElementById('campaigns');root.replaceChildren();
+ const featured=new Set(data.campaigns.slice(0,1).map(c=>c.id));
+ for(const model of ['qwen36','gemma4']){const best=data.campaigns.find(c=>c.status.startsWith('finished')&&c.paired?.some(p=>p.model===model&&p.matched_finished_pairs>0))??data.campaigns.find(c=>c.paired?.some(p=>p.model===model&&p.matched_finished_pairs>0))??data.campaigns.find(c=>Object.keys(c.summary).some(k=>k.startsWith(model+' /')));if(best)featured.add(best.id);}
+ const archive=el('details');archive.append(el('summary','Earlier experiments and setup failures'));
+ if(!data.campaigns.length)root.append(el('p','No campaigns recorded yet.'));
+ for(const c of data.campaigns){const section=el('section');section.append(el('h2',c.id.replace(/^\d{8}T\d{6}Z-/,'').replaceAll('-',' ')),el('small',c.id),el('p',(c.approach??'Architecture pilot')+' · '+c.status+' · Experimental; no production promotion'));
+ for(const l of c.learning??[]){if(l.instruction_changed===false)section.append(el('p',l.model+': learner proposed no change. Differences between these repeated baseline runs are variation, not learned improvement.'));}
+ for(const r of c.learning_rounds??[]){const before=Object.values(r.outcomes?.incumbent??{})[0],after=Object.values(r.outcomes?.candidate??{})[0];section.append(el('p',`Learning round ${r.round}: ${r.status}${before&&after?` · finished ${before.complete}/${before.attempts} → ${after.complete}/${after.attempts} · clean ${before.clean} → ${after.clean} · ${before.seconds.toFixed(1)}s → ${after.seconds.toFixed(1)}s`:''}.`));}
+ if(!Object.keys(c.summary).length && Object.keys(c.development_summary??{}).length)section.append(el('p',`${c.development_executions??0} real development trials recorded. Evaluation is separate and begins only after retention.`));
+ if(c.retained_runtime?.response_tokens)section.append(el('p',`Frozen model-proposed settings: ${c.retained_runtime.response_tokens} output-token limit · reasoning ${c.retained_runtime.enable_thinking==='off'?'off':'server default'}. Experimental, not a production default.`));
+ if(c.command_seconds)section.append(el('small',`Whole campaign: ${(c.command_seconds/60).toFixed(1)} minutes including model setup and cleanup.`));
+ if(c.qualification?.confirmed_on_known_templates)section.append(el('p','Confirmed improvement across six browser templates. Retained in the lab library; broader desktop qualification remains open.'));
+ const table=el('table'),head=el('tr');for(const label of ['Model / approach','Finished task','Clean','Time','Blocked'])head.append(el('th',label));table.append(head);
+ for(const [label,s] of Object.entries(c.summary)){const tr=el('tr');for(const value of [armName(c,label)+(s.actual_models?.length?' ('+s.actual_models.join(', ')+')':''),`${s.complete}/${s.attempts}`,`${s.clean}/${s.attempts}`,s.seconds.toFixed(1)+'s',s.blocked])tr.append(el('td',value));table.append(tr);}section.append(table);
+ for(const [label,s] of Object.entries(c.summary)){if(s.measured_usage_trials)section.append(el('p',`${label}: ${s.model_calls} model calls · ${s.prompt_tokens.toLocaleString()} input / ${s.completion_tokens.toLocaleString()} output tokens · ${s.empty_answers} empty answers · ${s.length_stops} output-limit stops. Usage measured on ${s.measured_usage_trials}/${s.attempts} trials.`));}
+ for(const pair of c.paired??[]){const ratio=pair.median_paired_time_ratio;section.append(el('p',`${pair.model} · ${armName(c,pair.candidate)}: ${pair.matched_finished_pairs} paired trials · ${pair.completion_losses.length} completion regressions · ${pair.clean_gains.length} clean gains / ${pair.clean_losses.length} clean regressions${ratio===null?'':` · time ${(ratio*100).toFixed(0)}% of baseline`}. ${pair.provisional_signal?'Provisional signal only.':'No consistent advantage established.'}`));}
+ if(c.blocked_arms.length)section.append(el('p','Development blocked: '+c.blocked_arms.map(x=>x.model+' / '+x.arm).join(', ')));
+ const details=el('details');details.append(el('summary','Individual trials: Choose · Execute · Complete'));
+ for(const t of c.trials){const line=el('p');line.textContent=`${t.model} · ${t.arm} · ${t.variant} · ${t.status} · ${['choose','execute','complete'].map(k=>k+': '+(t[k]===null?'unmeasured':t[k]?'pass':'fail')).join(' · ')} · ${t.seconds?.toFixed(1)??'—'}s`;const drill=el('details');drill.append(el('summary',line.textContent));for(const op of t.operations??[])drill.append(el('p',`Step ${op.step}: ${op.operation}`));details.append(drill);}section.append(details);(featured.has(c.id)?root:archive).append(section);
+ }if(archive.children.length>1)root.append(archive);}
+render().catch(()=>document.getElementById('campaigns').textContent='Could not load results.');
+
+document.getElementById("refresh").addEventListener("click",()=>render().catch(()=>{}));

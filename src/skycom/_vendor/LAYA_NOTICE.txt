@@ -1,0 +1,8 @@
+laya_page.py is an unmodified copy of localdecide/page.py from laya-browser-agent
+https://github.com/ChenneyZhuang/laya-browser-agent
+Author: Chenney Zhuang
+Revision: c71b7c7b3319d0b8e5a93eec150af2e6ba5cfc35
+License: Apache-2.0; full license in LAYA_LICENSE.txt.
+The source retains its attribution to browser-use/jev-ultrafast (MIT) for the
+operation vocabulary, speculative target question design, and instruction text.
+See upstream README section Reference implementations & sources.

@@ -1,0 +1,69 @@
+{
+  "status": "trial rejected for promotion; server stopped; SSD weights and tokenizer retired after verification; restore retained archives before launch",
+  "cwd": "/Volumes/T7/Model-Library/Skycom-Runtimes/decisio-eb2b3de8/source",
+  "revision": "eb2b3de85bf11ebd2476eca273263c78e1c88fd2",
+  "environment": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "HF_HOME": "/Volumes/T7/Model-Library/Skycom-Runtimes/hf-cache",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "argv": [
+    "/Users/MacBook/dev/skycom-storage-reclaim-proof/.venv/bin/skycom",
+    "storage",
+    "run",
+    "Decisio-Gemma4-31B-MLX6-7d13b589",
+    "--",
+    "/Users/MacBook/dev/skycom-storage-reclaim-proof/.venv/bin/skycom",
+    "storage",
+    "run",
+    "Decisio-Gemma4-Tokenizer-842da379",
+    "--",
+    "/Volumes/T7/Model-Library/Skycom-Runtimes/decisio-eb2b3de8/.venv/bin/python",
+    "-m",
+    "decisio.serve.vllm_engine",
+    "--backend",
+    "mlx",
+    "--base",
+    "gemma-4-31b",
+    "--model",
+    "/Volumes/T7/Model-Library/Skycom/Decisio-Gemma4-31B-MLX6-7d13b589",
+    "--tokenizer",
+    "/Volumes/T7/Model-Library/Skycom/Decisio-Gemma4-Tokenizer-842da379",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18103"
+  ],
+  "expected_endpoint": "http://127.0.0.1:18103",
+  "notes": [
+    "Both assets hold leases; no shared runtime modified.",
+    "Use native typed endpoint; this is not a chat controller.",
+    "Loopback only; availability must be checked before launch.",
+    "Model and tokenizer must be verified retained assets first."
+  ],
+  "restore_argv": [
+    [
+      "/Users/MacBook/dev/skycom-storage-reclaim-proof/.venv/bin/skycom",
+      "storage",
+      "restore",
+      "Decisio-Gemma4-31B-MLX6-7d13b589-4b242fde29ef5597",
+      "--name",
+      "Decisio-Gemma4-31B-MLX6-7d13b589"
+    ],
+    [
+      "/Users/MacBook/dev/skycom-storage-reclaim-proof/.venv/bin/skycom",
+      "storage",
+      "restore",
+      "Decisio-Gemma4-Tokenizer-842da379-1d9b5a78366e16cc",
+      "--name",
+      "Decisio-Gemma4-Tokenizer-842da379"
+    ]
+  ],
+  "retirement_evidence": [
+    "evidence/decisio-ssd-retirement-v1.json",
+    "evidence/decisio-tokenizer-ssd-retirement-v1.json",
+    "evidence/decisio-retirement-path-check-v1.json"
+  ]
+}

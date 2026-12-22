@@ -1,0 +1,223 @@
+{
+  "retrieved_utc": "2026-10-11T09:08:20.192356+00:00",
+  "scope": "Published external benchmark snapshots; not Skycom evaluation or a cross-benchmark ranking.",
+  "sources": [
+    {
+      "artifact": "evidence/research-benchmark-heaven-v1.6.1-2026-10-11.json",
+      "sha256": "3d4af307fc729c6d8be99b0ecc56eeff1269e0d894911b3d163ea14c2fe6e306"
+    },
+    {
+      "artifact": "evidence/research-jevbench-coherence-2026-10-11.json",
+      "sha256": "1baef108595b17ee738c3a595b8a98588618670f25a7a0503c21d79147aca1bc"
+    },
+    {
+      "artifact": "evidence/research-screenspot-pro-2026-10-11.json",
+      "sha256": "78bdb52432e27d4814ad944e5c11d7322b06b0d26729c446ef7c841460cf2788"
+    }
+  ],
+  "benchmark_heaven": {
+    "url": "https://benchmarkheaven.com/api/decision-results/jevbench/v1.6.1/json",
+    "release": "v1.6.1",
+    "source_sha256": "5cd8c1332226ea9c179883d2285c0d8b8cc593ae38f2645197364a7ddd9c83c1",
+    "leaders": [
+      {
+        "name": "Quyet-1.0-Large (Chinh Nguyen, Gemma-4-31B decoder, option-letter logits)",
+        "open_capability_rank": 1,
+        "capability": 81.68880454670384,
+        "model_pin": null,
+        "source_url": "https://huggingface.co/chinhnc/Quyet-1.0-Large"
+      },
+      {
+        "name": "decisio v0.8.0 on gemma-4-31B-it (frozen, FP8 on load, one prefill per state, self-hosted)",
+        "open_capability_rank": 2,
+        "capability": 79.56974174390604,
+        "model_pin": "aminry/decisio@5b42101a191d222062a795194b0aedb5003bf6ea + google/gemma-4-31B-it@842da379",
+        "source_url": "https://github.com/aminry/decisio"
+      },
+      {
+        "name": "deck-31B (krishna765, frozen Gemma-4-31B-it, TorchAO FP8 dynamic)",
+        "open_capability_rank": 3,
+        "capability": 77.5907429125261,
+        "model_pin": null,
+        "source_url": "https://github.com/krishna-gogineni-765/deck31b"
+      },
+      {
+        "name": "Ren\u00e9-1 31B FP8 (salfatigroup, Gemma 4 31B full fine-tune, one-pass option readout)",
+        "open_capability_rank": 4,
+        "capability": 75.9540833183004,
+        "model_pin": "salfatigroup/rene-1-31b-fp8@bd634489957f8da63ccce858ee33fd6c2929d286",
+        "source_url": "https://huggingface.co/salfatigroup/rene-1-31b-fp8"
+      },
+      {
+        "name": "H2O-Lightning-4B v1.1 (H2O.ai, Qwen3.5-4B fine-tune, stock vLLM + open shim)",
+        "open_capability_rank": 5,
+        "capability": 74.99619636935047,
+        "model_pin": "h2oai/h2o-lightning-4b@193ad740925b176a3b70a5a13a7cff2f2fadd01e",
+        "source_url": "https://huggingface.co/h2oai/h2o-lightning-4b"
+      },
+      {
+        "name": "Bobcat Flash 1.2 (Gemma-4-26B-A4B-it + two merged rank-64 LoRA adapters, typed-decision readout at the first answer position, FP8, self-hosted)",
+        "open_capability_rank": 6,
+        "capability": 73.4936722737144,
+        "model_pin": "sanghwa-na/bobcat-flash-1.2@58d15456937ce58625b13a5e3d982846554a3aef",
+        "source_url": "https://huggingface.co/sanghwa-na/bobcat-flash-1.2"
+      },
+      {
+        "name": "Surogate Rune 26B-A4B v3 (v1.6 pool)",
+        "open_capability_rank": 7,
+        "capability": 73.46807972140657,
+        "model_pin": "surogate/rune-26b-a4b-GGUF@bd4a7cbbed66af1a95dfbac12cabf52e6e677411",
+        "source_url": "https://huggingface.co/surogate/rune-26b-a4b-GGUF"
+      },
+      {
+        "name": "decider-12b v2 (Mapika)",
+        "open_capability_rank": 8,
+        "capability": 72.50047627291733,
+        "model_pin": "Mapika/decider-12b@8ac1efa708b71b86ae33b01d2a8d7a3ddcb48e66",
+        "source_url": "https://huggingface.co/Mapika/decider-12b"
+      }
+    ]
+  },
+  "coherence": {
+    "url": "https://jevbench.github.io/data/leaderboard.json",
+    "leaders": [
+      {
+        "model": "open-jev-9b",
+        "overall": 0.8385457516339869,
+        "ci": [
+          0.8249583266515135,
+          0.8521996455618613
+        ],
+        "rank_range": [
+          1,
+          2
+        ]
+      },
+      {
+        "model": "jevany-gemma-4b",
+        "overall": 0.8119771241830066,
+        "ci": [
+          0.7900040441080647,
+          0.8324201896390618
+        ],
+        "rank_range": [
+          1,
+          7
+        ]
+      },
+      {
+        "model": "jevany-qwen-4b",
+        "overall": 0.7938562091503268,
+        "ci": [
+          0.7716193720782426,
+          0.8139611971346952
+        ],
+        "rank_range": [
+          2,
+          7
+        ]
+      },
+      {
+        "model": "decider-4b",
+        "overall": 0.7840686274509804,
+        "ci": [
+          0.759998781390264,
+          0.806532266136715
+        ],
+        "rank_range": [
+          2,
+          8
+        ]
+      },
+      {
+        "model": "jevany-qwen-4b-direct",
+        "overall": 0.7777124183006536,
+        "ci": [
+          0.7535725477880336,
+          0.8023803067607707
+        ],
+        "rank_range": [
+          2,
+          8
+        ]
+      },
+      {
+        "model": "tinyjev-4b",
+        "overall": 0.773202614379085,
+        "ci": [
+          0.7541372824959122,
+          0.7915700980225373
+        ],
+        "rank_range": [
+          2,
+          8
+        ]
+      }
+    ]
+  },
+  "grounding": {
+    "url": "https://gui-agent.github.io/grounding-leaderboard/results/screenspot_pro.json",
+    "leaders": [
+      {
+        "name": "GroundCascade (Indeed-UI-32B + KV-Ground-8B)",
+        "overall": 0.8513598987982289,
+        "description": "Training-free geometric consistency cascade; Indeed-UI-32B primary/verifier + conditional KV-Ground-8B helper; fixed 0.5 zoom; 1% self-consistency gate; 4% cross-model agreement gate; greedy decoding; 2.574 average model calls/example.",
+        "link": ""
+      },
+      {
+        "name": "GroundCascade (Indeed-UI-32B + Indeed-UI-8B)",
+        "overall": 0.8500948766603416,
+        "description": "Training-free geometric consistency cascade; Indeed-UI-32B primary/verifier + conditional Indeed-UI-8B helper; fixed 0.5 zoom; 1% self-consistency gate; 4% cross-model agreement gate; greedy decoding; 2.572 average model calls/example.",
+        "link": ""
+      },
+      {
+        "name": "Indeed-UI-32B-zoomin",
+        "overall": 0.8273244781783681,
+        "description": "",
+        "link": "https://github.com/intelligence-indeed/Indeed-UI"
+      },
+      {
+        "name": "Indeed-UI-8B-zoom-in",
+        "overall": 0.8096141682479443,
+        "description": "",
+        "link": "https://www.modelscope.cn/models/IntellgenceIndeed/Indeed-UI-8B"
+      },
+      {
+        "name": "KV-Ground-8B + Qwen3.5-27B Consistency Router",
+        "overall": 0.809,
+        "description": "Heterogeneous ensemble of KV-Ground-8B-BaseGuiOwl1.5-0315 and Qwen3.5-27B-AWQ-4bit. Both models run independent 2-step zoom-in pipelines (crop_ratio=0.5). Per sample, the model with lower zoom consistency (step-2 prediction closer to crop center = higher confidence) is selected. KV-Ground selected for 64.9% of samples, Qwen3.5-27B for 35.1%.",
+        "link": "https://github.com/omxyz/zoom-consistency-routing"
+      },
+      {
+        "name": "KV-Ground-GuiOwl1.5-0315-8B-ZoomIn",
+        "overall": 0.8051865907653384,
+        "description": "",
+        "link": "https://huggingface.co/vocaela/KV-Ground-8B-BaseGuiOwl1.5-0315"
+      },
+      {
+        "name": "Holo2-235B-A22B (Agentic)",
+        "overall": 0.7849462365591398,
+        "description": "Holo2-235B-A22B (Agentic)",
+        "link": "https://huggingface.co/Hcompany/Holo2-235B-A22B"
+      },
+      {
+        "name": "MAI-UI-32B (MVP)",
+        "overall": 0.7746212121212122,
+        "description": "MVP on attention layer 48; max inference process is 2.",
+        "link": ""
+      },
+      {
+        "name": "AdaZoom-GUI-4B (cond. zoom-in, refine w/ Qwen3.5-397B)",
+        "overall": 0.7678684376976597,
+        "description": "Conditional zoom-in and refine with Qwen3.5-397B-A17B",
+        "link": ""
+      },
+      {
+        "name": "KV-Ground-GuiOwl1.5-4B-0228-ZoomIn",
+        "overall": 0.7640733712839974,
+        "description": "",
+        "link": "https://huggingface.co/vocaela/KV-Ground-4B-BaseGuiOwl1.5-0228"
+      }
+    ]
+  }
+}

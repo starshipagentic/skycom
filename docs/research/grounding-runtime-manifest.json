@@ -1,0 +1,8 @@
+{
+  "model_revision": "a3c224bdd97ed6de15baef3524eb590c480e0d78",
+  "files": {
+    "grounding_eval.py": "8229f047f3b2f034dd8a583dbf5675386f48c63f877629d7a87b1bd239d0261d",
+    "grounding_server.py": "25f0d57c18becb89ae6f0a0bbb02feacfad510f82b06ff4a674182a1ddfaf61f",
+    "kv-ground-refusal-prompt.json": "90a0e683d86316ef23c1a77d88016a4b379e35563f086434fef1abd69772f230"
+  }
+}

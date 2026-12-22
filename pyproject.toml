@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "skycom"
+version = "0.1.0"
+description = "Mission control for a tiny local model that runs your Mac — guided local-model setup, health dashboard, computer-use tool lanes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "tsomerville" }]
+keywords = ["tui", "ollama", "local-llm", "computer-use", "dashboard", "macos"]
+dependencies = []
+
+[project.optional-dependencies]
+browser = ["playwright>=1.49,<2"]
+pdf = ["pypdf>=6.1,<7", "reportlab>=4,<6", "pdfplumber>=0.11,<1"]
+native = ["pyobjc-framework-Quartz>=12.2,<13; sys_platform == 'darwin' and python_version >= '3.10'", "pyobjc-framework-Vision>=12.2,<13; sys_platform == 'darwin' and python_version >= '3.10'", "pyobjc-framework-ApplicationServices>=12.2,<13; sys_platform == 'darwin' and python_version >= '3.10'"]
+
+[project.scripts]
+skycom = "skycom.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/starshipagentic/skycom"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/skycom"]
+artifacts = ["src/skycom/fonts/*"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/skycom/**", "README.md", "LICENSE", "NOTICE", "pyproject.toml"]
